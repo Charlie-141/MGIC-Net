@@ -1,4 +1,5 @@
 #include <iostream>
+#include <cstdlib>
 #include <SFML/Graphics.hpp>
 #include "Game.h"
 
@@ -78,6 +79,9 @@ int main()
     game.render();
     window.display();
   }
-
   return 0;
+
 }
+
+
+
